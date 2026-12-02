@@ -1,7 +1,9 @@
-CC=gcc
+CC = gcc
+CFLAGS = -Wall -g -O0
+LDLIBS = -ldcgm
 
 all:
-	$(CC) gssr-record.c gssr-record-tests.c -Wall -g -O0 -ldcgm -o gssr-record 
+	$(CC) $(CPPFLAGS) $(CFLAGS) gssr-record.c gssr-record-tests.c $(LDFLAGS) $(LDLIBS) -o gssr-record
 
 clean:
 	rm gssr-record
