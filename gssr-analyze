@@ -926,8 +926,7 @@ def heatmaps(pdf, df, metadf):
         ['DCGM_FI_PROF_PIPE_FP16_ACTIVE_avg',   100, 'b', 'fp16',   'Blues'],
         ]
 
-    from packaging import version
-    if version.parse(mpl.__version__) >= version.parse("3.7"):
+    if hasattr(mpl, 'colormaps') and hasattr(mpl.colormaps, 'get_cmap'):
         cmap_func = mpl.colormaps.get_cmap
     else:
         cmap_func = cm.get_cmap

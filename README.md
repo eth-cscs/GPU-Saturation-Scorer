@@ -15,11 +15,11 @@ make
 
 # Quick Start Example
 A simple example to test the setup is to record a few seconds of no activity.
-Here we fist run the `sleep` command for 30 seconds and store the recorded data in a directory called `gr-sleep-test`.
+Here we first run the `sleep` command for 30 seconds. The recorded data is stored in a directory called `gssr_report`.
 The PDF report is created using the data in that directory.
 ```bash
 ./gssr-record sleep 30
-./gssr-analyze gssr-report -o gr-sleep-test-report.pdf
+./gssr-analyze gssr_report -o gr-sleep-test-report.pdf
 ```
 
 # Recording Metrics
